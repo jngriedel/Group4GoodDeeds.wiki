@@ -8,6 +8,9 @@
 
 # Deeds
 ## Rate
+* As a logged in user I would like to be able to rate a deed
+When I'm on the deeds/:id page
+
 ## View Inventor
 ## View All Reviews
 
