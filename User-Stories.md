@@ -24,13 +24,7 @@
 * As a logged in user I would like to be able to rate a deed
     * When I'm on the deeds/:id page I should see the deeds information including title, inventor, current average rating, description, user status, and emoji
     * I should be able to see the reviews
-    * I should be able to rate the deed without writing a review using the star system rating
-* As an unregistered user if I attempt to rate it will redirect to login page
-
-## View Inventor
-* As an unregistered or registered user I would like to view the inventor of the deed
-    * When I'm on the inventor/:id page I should see the picture of the inventor, the inventor's bio, list of inventor's deeds.
-
+   
 ## View All Reviews
 * As unregistered or registered user I would like to view all the reviews of a deed
 * As a registered user I would like to view all the reviews I've left
