@@ -8,6 +8,8 @@
 * As an unregistered user I should be able to sign up with a "Sign Up" button on the log in page
 * As an unregistered user I should be able to enter my credentials and create an authenticated profile with email and password
 ## Demo User
+* As an unregistered user I should be able to click the "Demo User" button on the log-in page
+
 ## Log out
 * As a logged in user I should be able to log out with a "Log Out" button presented on the nav bar
 * As a logged out user I should not be able to do any CRUD operations with karmas and deeds
@@ -76,3 +78,6 @@
 * As an unregistered user it should redirect to the log-in page
 
 
+# Statuses
+##Set/Change Status
+*As a registered user I should be able to set and change the status of a deed using the status selector below a deed.
