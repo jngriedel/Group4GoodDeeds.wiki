@@ -1,7 +1,7 @@
 # Users
 
 ## Log in
-* As a user I should be able to log in with a "Log In" button and remained logged in as my user credentials
+* As a user I should be able to log in with a "Log In" button and remain logged in as my user credentials
 * If I enter the incorrect credentials, I should be asked to correct my credentials
 * As a logged in user, I should be able to see my personal information presented throughout the website, such as my deeds and reviews
 ## Sign Up
@@ -9,6 +9,7 @@
 * As an unregistered user I should be able to enter my credentials and create an authenticated profile with email and password
 ## Demo User
 * As an unregistered user I should be able to click the "Demo User" button on the log-in page
+* As a Demo User I should have all the same permissions as a registered user
 
 ## Log out
 * As a logged in user I should be able to log out with a "Log Out" button presented on the nav bar
