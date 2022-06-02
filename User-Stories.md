@@ -36,9 +36,11 @@
 
 ## Create New Karma
 * As a registered/logged-in user I would like to be able to create new Karmas
-    * when I'm on the /mydeeds page I should be able to create the new karma using the input box and submit button
+    * when I'm on the /mydeeds page I should be able to create the new karma by clicking the "new karma" button and using the input box and submit button
     * Once the karma is submitted it should be listed in the karma list immediately 
-* As a unregistered user I should like to not be able to create new Karmas
+    * As an unregistered user, I should not be able to access the /mydeeds route, and should instead be redirected to the login page.
+
+
 
 ## Edit Karma Lists
 * As a registered/logged-in user I should be able to click on the karma in the list to update the table to the deeds within the karma
@@ -47,25 +49,22 @@
       * As an unregistered user it should redirect to the log-in page
     * Delete Deed From Karma
       * As a registered/logged-in user on the /mydeeds page I should be able to click edit on a deed and select the karma that I want to remove that deed from
-* As an unregistered user it should redirect to the log-in page
+
 
 ## Edit Karma Name
 * As a registered/logged-in user I should be able to click on the edit button to update the name of any of the karmas
     * Clicking on the button should take me to a page that I can see all the karmas in the table with rename buttons next to them
-* As an unregistered user it should redirect to the log-in page
+
 
 ## Remove Karma
-* As a registered/logged-in user I should be able to click on the edit button to remove any of the karmas
+* As a registered/logged-in user I should be able to click on the edit button to bring up the list, and then click the X next to the karma name to remove any of the karmas
 * As an unregistered user it should redirect to the log-in page
 
 # Reviews
 
-## View Whole Review (From Deed or from User Page)
-* As a registered or unregistered user I should be able to click on a review from a deed and be redirected to that review page
-
 ## Create New Review
 * As a registered user I should be able to create a review from both the deed and mydeeds page
-    * When clicking the write a review button I should be redirected to the write a review page
+    * When clicking the write a review button I be presented with a form to write a review.
 * As an unregistered user it should redirect to the log-in page
 
 ## Edit Review
@@ -76,12 +75,4 @@
 * As a registered user I should be able to remove a review that I've written from the mydeeds page that will also remove it from the deed
 * As an unregistered user it should redirect to the log-in page
 
-# Statuses
-
-## Set Status
-* As a registered user I should be able to set a status for a deed on the deed page
-* As an unregistered user it should redirect to the log-in page
-## Change Status
-* As a registered user I should be able to change a status for a deed on the deed page
-* As an unregistered user it should redirect to the log-in page
 
