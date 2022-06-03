@@ -31,7 +31,7 @@
 
 # Karmas
 
-## Create New Karma
+## Create New Karma (Dynamic)
 * As a registered/logged-in user I would like to be able to create new Karmas
     * when I'm on the /mydeeds page I should be able to create the new karma by clicking the "new karma" button and using the input box and submit button
     * Once the karma is submitted it should be listed in the karma list immediately 
@@ -59,7 +59,7 @@
 
 # Reviews
 
-## Create New Review
+## Create New Review (Dynamic)
 * As a registered user I should be able to create a review from both the deed and mydeeds page
     * When clicking the write a review button I be presented with a form to write a review.
 * As an unregistered user it should redirect to the log-in page
