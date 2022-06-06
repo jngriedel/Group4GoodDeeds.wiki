@@ -2,6 +2,9 @@
 This page displays the log-in form with email and password, as well as the demo user log-in and sign-up options
  * GET /log-in
  * POST /log-in
+# /log-out
+This route will log the user out and redirect to the login page
+ * POST /log-out
 # /sign-up
 This page displays the sign-up form with email, password and confirmed password.
  * GET /sign-up
